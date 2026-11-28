@@ -8,6 +8,7 @@
 | Файл | Роль |
 |---|---|
 | `.github/agents/build-engineer.agent.md` | manifest: роль, правила, заборони, критерії завершення |
+| `.github/skills/init-project/SKILL.md` | skill: повний послідовний сценарій створення проєкту |
 | `.github/skills/project-scaffold/SKILL.md` | skill: структура проєкту, Hello World, README, .gitignore |
 | `.github/skills/build-and-test/SKILL.md` | skill: Cargo, функція додавання, тест BasicAddition |
 | `.github/skills/github-actions/SKILL.md` | skill: `ci.yml` з матрицею трьох ОС |
@@ -16,7 +17,7 @@
 | `.github/prompts/create-build.prompt.md` | command → build-and-test |
 | `.github/prompts/create-actions.prompt.md` | command → github-actions |
 | `.github/prompts/check.prompt.md` | command: перевірка без змін |
-| `.github/prompts/init.prompt.md` | orchestrator |
+| `.github/prompts/init-project.prompt.md` | orchestrator: команда `/init-project`, що запускає skill `init-project` |
 
 У GitHub Copilot для VS Code команди (commands) реалізуються як prompt-файли `*.prompt.md` і викликаються в чаті
 через `/<назва>`; skills – як файли `SKILL.md` у `.github/skills/`; manifest – як custom agent `*.agent.md`.

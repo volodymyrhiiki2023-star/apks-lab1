@@ -32,7 +32,8 @@ scripts/check.sh, check.ps1  # перевірка для команди check
 - не комітити артефакти збірки; не оголошувати успіх без `/check`.
 
 ## Послідовність кроків
-1) git-init, 2) create-project, 3) create-build, 4) create-actions, 5) check. Якщо крок неуспішний, наступні не виконуються, а користувач отримує вивід команди.
+Повний сценарій запускається командою `/init-project` (`.github/prompts/init-project.prompt.md`) із використанням skill `.github/skills/init-project/SKILL.md`.
+Послідовність: 1) git-init, 2) create-project, 3) create-build, 4) create-actions, 5) check. Якщо крок неуспішний, наступні не виконуються, а користувач отримує вивід команди.
 
 ## Коли роботу виконано
 - [ ] тест `tests/basic.rs::BasicAddition` проходить

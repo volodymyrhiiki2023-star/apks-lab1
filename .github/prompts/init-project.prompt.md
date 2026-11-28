@@ -2,7 +2,9 @@
 mode: agent
 description: Повний сценарій створення проєкту
 ---
-# /init
+# /init-project
+
+Застосувати skill `init-project` і виконати його кроки послідовно.
 
 1. `/git-init`
 2. `/create-project`
