@@ -1,0 +1,18 @@
+VCD info: dumpfile tb_uart.vcd opened for output.
+93.13 us: loopback rx 0x00 perr=0 ferr=0
+ok  : loopback byte
+188.63 us: loopback rx 0x5a perr=0 ferr=0
+ok  : loopback byte
+284.13 us: loopback rx 0xc3 perr=0 ferr=0
+ok  : loopback byte
+379.63 us: loopback rx 0xff perr=0 ferr=0
+ok  : loopback byte
+496.88 us: ext rx 0x96 perr=0 ferr=0
+ok  : ext 0x96 ok
+609.71 us: ext rx 0x3c perr=1 ferr=0
+ok  : ext 0x3C parity error
+722.55 us: ext rx 0xa7 perr=0 ferr=1
+ok  : ext 0xA7 frame error
+ok  : glitch 1us ignored
+ALL TESTS PASSED at 866.74 us
+tb_uart.v:98: $finish called at 866740163 (1ps)
