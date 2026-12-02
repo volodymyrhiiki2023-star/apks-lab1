@@ -1,0 +1,20 @@
+
+6. Printing statistics.
+
+=== uart_top ===
+
+   Number of wires:                132
+   Number of wire bits:            453
+   Number of public wires:         132
+   Number of public wire bits:     453
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                289
+     SB_CARRY                       65
+     SB_DFFER                       47
+     SB_DFFES                        1
+     SB_DFFR                        25
+     SB_DFFS                         3
+     SB_LUT4                       148
+
